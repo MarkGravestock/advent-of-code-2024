@@ -1,0 +1,11 @@
+[versions]
+kotlin = "2.4.21"
+kotest = "6.2.7"
+
+[libraries]
+kotest-runner-junit6 = { module = "io.kotest:kotest-runner-junit6-jvm", version.ref = "kotest" }
+kotest-assertions-core = { module = "io.kotest:kotest-assertions-core-jvm", version.ref = "kotest" }
+kotest-assertions-table = { module = "io.kotest:kotest-assertions-table", version.ref = "kotest" }
+
+[plugins]
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
