@@ -1,5 +1,5 @@
 plugins {
-    kotlin("jvm") version "2.1.0"
+    alias(libs.plugins.kotlin.jvm)
 }
 
 sourceSets {
@@ -11,9 +11,14 @@ sourceSets {
     }
 }
 
+kotlin {
+    jvmToolchain(25)
+}
+
 dependencies {
     testImplementation(libs.kotest.assertions.core)
-    testImplementation(libs.kotest.runner.junit5)
+    testImplementation(libs.kotest.assertions.table)
+    testImplementation(libs.kotest.runner.junit6)
 }
 
 tasks.test {
@@ -22,6 +27,6 @@ tasks.test {
 
 tasks {
     wrapper {
-        gradleVersion = "8.11.1"
+        gradleVersion = "9.9.3"
     }
 }
